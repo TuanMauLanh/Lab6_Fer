@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+  color: #222;
+}
+
+button {
+  cursor: pointer;
+}
+
+.navbar {
+  display: flex;
+  gap: 24px;
+  padding: 20px 40px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar a {
+  color: #333;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #0077cc;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 25px auto;
+}
+
+.page-title {
+  padding: 35px;
+  margin-bottom: 35px;
+  text-align: center;
+  color: white;
+  background: #22272e;
+}
+
+.page-title h1 {
+  margin: 0;
+}
+
+.quiz-card {
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 58px;
+  padding: 15px;
+  background: #dbeafe;
+  border: 2px solid transparent;
+  border-radius: 6px;
+}
+
+.option:hover {
+  border-color: #2f80ed;
+}
+
+.option.selected {
+  background: #93c5fd;
+  border-color: #1d4ed8;
+}
+
+.navigation-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.navigation-buttons button,
+.bottom-buttons button,
+.try-again {
+  padding: 10px 18px;
+  color: white;
+  background: #138dd1;
+  border: none;
+  border-radius: 4px;
+}
+
+.navigation-buttons button:disabled {
+  cursor: not-allowed;
+  background: #aaa;
+}
+
+.bottom-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.review-item {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 115px;
+  padding: 14px;
+  text-align: left;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.review-item.answered {
+  background: #d1fae5;
+}
+
+.review-item.unanswered {
+  background: #fee2e2;
+}
+
+.score-box {
+  padding: 20px;
+  margin-bottom: 25px;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+}
+
+.result-card {
+  padding: 20px;
+  margin-bottom: 18px;
+  border-radius: 7px;
+}
+
+.result-card.correct {
+  background: #d1fae5;
+  border: 1px solid #10b981;
+}
+
+.result-card.incorrect {
+  background: #fee2e2;
+  border: 1px solid #ef4444;
+}
+
+.result-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.try-again {
+  margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .review-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    padding: 15px;
+  }
+}
